@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">G</string>
+    <string name="settings">设置</string>
+    <string name="scroll_speed">滚动速度</string>
+    <string name="font_size">字体大小</string>
+    <string name="scroll_direction">滚动方向</string>
+    <string name="import_file">导入文件</string>
+    <string name="confirm">确认</string>
+    <string name="back">返回</string>
+    <string name="direction_up_down">上下</string>
+    <string name="direction_down_up">下上</string>
+    <string name="direction_left_right">左右</string>
+    <string name="direction_right_left">右左</string>
+    <string name="remember_position">记忆滚动位置</string>
+    <string name="remember_position_desc">开启后，下次打开书籍时自动恢复到上次的滚动位置</string>
+</resources>

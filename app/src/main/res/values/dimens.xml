@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="default_font_size">48sp</dimen>
+    <dimen name="min_font_size">24sp</dimen>
+    <dimen name="max_font_size">96sp</dimen>
+</resources>
+
